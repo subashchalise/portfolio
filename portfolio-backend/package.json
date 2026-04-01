@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "start": "sanity start"
+  },
+  "keywords": [],
+  "author": "Subash Chalise",
+  "license": "ISC",
+  "description": "Backend for IT Portfolio",
+  "dependencies": {
+    "lucide-react": "^0.300.0",
+    "sanity": "^5.0.0",
+    "styled-components": "^6.0.0"
+  }
+}
